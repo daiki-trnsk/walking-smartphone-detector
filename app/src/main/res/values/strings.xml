@@ -1,3 +1,4 @@
 <resources>
     <string name="app_name">WalkingSmartphoneDetector</string>
+    <string name="accessibility_service_description">スマホ操作イベントをLogcatに出力します（研究用）</string>
 </resources>
